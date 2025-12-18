@@ -1,0 +1,16 @@
+---
+server:
+  port: 8002
+spring:
+  application:
+    name: tracing-fail
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: dynamially-set-in-test
+          jwk-set-uri: dynamially-set-in-test
+
+logging:
+  level:
+    ROOT: info
